@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeepThought Project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="https://deepthought.education/assets/images/logo/logo.svg" alt="logo" class="logo">
+        </div>
+        <div class="nav-right">
+            <ul class="links">
+                <li><a href="#" class="circle-icon active"><i class="fas fa-home"></i></a></li>
+                <li><a href="#" class="circle-icon"><i class="fas fa-binoculars"></i></a></li>
+                <li><a href="#" class="circle-icon"><i class="fas fa-tools"></i></a></li>
+                <li><a href="#" class="circle-icon"><i class="fas fa-bell"></i></a></li>
+            </ul>
+            <div class="user-pic"></div>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-top">
+                <h3>Journey Board</h3>
+                <button id="toggle-btn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+            <div class="sidebar-list">
+                <ul id="journey-list">
+                    </ul>
+            </div>
+        </div>
+
+        <main class="content-area">
+            
+            <header class="header-section">
+                <h1 id="main-title">Loading...</h1>
+                <button class="submit-btn">Submit Task</button>
+            </header>
+
+            <div class="description-box">
+                <h2 id="task-title">Loading...</h2>
+                <p id="task-description">Loading...</p>
+            </div>
+
+            <div class="cards-container" id="cards-container"></div>
+
+        </main>
+    </div>
+
+    <div class="floating-menu">
+        <button class="float-btn"><i class="fas fa-question"></i></button>
+        <button class="float-btn"><i class="fas fa-users"></i></button>
+        <button class="float-btn"><i class="fas fa-calendar"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
